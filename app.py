@@ -14,9 +14,9 @@ EMOJI = {"negative": "😠", "neutral": "😐", "positive": "😊"}
 
 @st.cache_resource
 def load_artifacts():
-    model = joblib.load("model/best_model.joblib")
-    vectorizer = joblib.load("model/vectorizer.joblib")
-    encoder = joblib.load("model/label_encoder.joblib")
+        model = joblib.load("best_model[1]")
+    vectorizer = joblib.load("vectorizer[1]")
+    encoder = joblib.load("label_encoder[1]")
     return model, vectorizer, encoder
 
 
